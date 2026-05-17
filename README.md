@@ -1,4 +1,4 @@
-# @appneural/plugin-shell
+# @appneural/cli-plugin-shell
 
 plugin-shell plugin for APPNEURAL CLI
 
